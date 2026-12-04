@@ -1,0 +1,38 @@
+---
+title: "Example Report for Lyon County, KS"
+subtitle: "Example weekly report base for consideration"
+author: "Dunsworth, Mann, and Associates, LLC"
+date: "2026-12-04"
+format:
+    html:
+        toc: true
+        toc-depth: 3
+        toc-location: left
+        self-contained: false
+        code-fold: true
+execute:
+  freeze: false
+  echo: false
+---
+
+```{r}
+#| label: setup
+#| echo: false
+#| message: false
+#| warning: false
+#| cache: false
+
+suppressWarnings({
+    suppressPackageStartupMessages({
+        library(tidyverse)
+        library(tidymodels)
+        library(devtools)
+        library(remotes)
+        library(ggpubr)
+        library(ggrepel)
+        library(ggraph)
+        library(gt)
+        library(gtExtras)
+    })
+})
+```
